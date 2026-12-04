@@ -4,7 +4,7 @@
 
 [\[A\]](#a) [\[B\]](#b) [\[C\]](#c) [\[D\]](#d) [\[E\]](#e) [\[F\]](#f) [\[G\]](#g) [\[H\]](#h) [\[I\]](#i) [\[J\]](#j) [\[K\]](#k) [\[L\]](#l) [\[M\]](#m) [\[N\]](#n) [\[O\]](#o) [\[P\]](#p) [\[Q\]](#q) [\[R\]](#r) [\[S\]](#s) [\[T\]](#t) [\[U\]](#u) [\[V\]](#v) [\[W\]](#w) [\[X\]](#x) [\[Y\]](#y) [\[Z\]](#z) 
 
-An inventory of 187 open source projects forked by [rosaldo](https://github.com/rosaldo), explained so you can tell what each one does and how to use it with an AI without opening it. It covers AI coding agents (Claude Code, Codex, Cursor, OpenCode), agent skills, MCP servers, LLM gateways, local LLM inference, RAG and document extraction, plus the tools around them.
+An inventory of 216 open source projects forked by [rosaldo](https://github.com/rosaldo), explained so you can tell what each one does and how to use it with an AI without opening it. It covers AI coding agents (Claude Code, Codex, Cursor, OpenCode), agent skills, MCP servers, LLM gateways, local LLM inference, RAG and document extraction, plus the tools around them.
 
 For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 
@@ -13,7 +13,7 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 ### [ACE-Step-1.5](https://github.com/rosaldo/ACE-Step-1.5)
 
 - **What it does and how to use it with AI:** Open-source music generation model that makes full songs from 10 seconds to 10 minutes on consumer hardware, with lyrics in 50+ languages, 1000+ styles, covers, repainting, stem separation and LoRA training. Install with uv on Python 3.11-3.12, then run the Gradio app on CUDA, Apple Silicon, AMD, Intel or CPU. MIT license.
-- **Forked from:** [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5)
+- **Forked from:** [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)
 - **Details:** [README](https://github.com/rosaldo/ACE-Step-1.5/blob/main/README.md)
 
 ### [agent-browser](https://github.com/rosaldo/agent-browser)
@@ -27,6 +27,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Structured workflows that capture your standards, stack and codebase details so AI coding agents get proper specs. Works with Claude Code, Cursor or any AI coding tool, on new products or existing codebases, in any language.
 - **Forked from:** [buildermethods/agent-os](https://github.com/buildermethods/agent-os)
 - **Details:** [README](https://github.com/rosaldo/agent-os/blob/main/README.md)
+
+### [Agent-Reach](https://github.com/rosaldo/Agent-Reach)
+
+- **What it does and how to use it with AI:** CLI that gives an agent read access to the web it cannot reach alone: search and read Bilibili, V2EX, GitHub, YouTube and web pages, plus X, Reddit and Xiaohongshu once logged in. Hand the agent the install.md link to set it up; `agent-reach` commands are read-only and incur no API fees. MIT license.
+- **Forked from:** [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+- **Details:** [README](https://github.com/rosaldo/Agent-Reach/blob/main/README.md)
 
 ### [agno](https://github.com/rosaldo/agno)
 
@@ -46,6 +52,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **Forked from:** [kju4q/ai-weekend-builds](https://github.com/kju4q/ai-weekend-builds)
 - **Details:** [README](https://github.com/rosaldo/ai-weekend-builds/blob/main/README.md)
 
+### [aihero-skills](https://github.com/rosaldo/aihero-skills)
+
+- **What it does and how to use it with AI:** Agent skills of small, composable engineering practices: grill-me interviews you about what you want, tdd runs a red-green-refactor loop, plus triage, to-spec, code-review and handoff. Install as a plugin in Claude Code, Codex or Copilot, or with `npx skills@latest add mattpocock/skills -a <agent>`. MIT license.
+- **Forked from:** [mattpocock/skills](https://github.com/mattpocock/skills)
+- **Details:** [README](https://github.com/rosaldo/aihero-skills/blob/main/README.md)
+
 ### [AIOS](https://github.com/rosaldo/AIOS)
 
 - **What it does and how to use it with AI:** AI Agent Operating System: a kernel layer that embeds LLMs into the operating system and manages what agents need, such as scheduling, context, memory, storage and tools. For developing and deploying LLM-based agents through its Agent SDK.
@@ -57,6 +69,18 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Synkra AIOX, a CLI-first AI orchestration framework with specialized agents and workflows for any domain. Activate agents inside your tool, for example `/agent-name` in Claude Code or `/skills` in Codex CLI. Distributed on npm as `@aiox-squads/core`.
 - **Forked from:** [SynkraAI/aiox-core](https://github.com/SynkraAI/aiox-core)
 - **Details:** [README](https://github.com/rosaldo/aiox-core/blob/main/README.md)
+
+### [anatomy](https://github.com/rosaldo/anatomy)
+
+- **What it does and how to use it with AI:** Agent skill that explains an idea by building it as an interactive isometric figure: dozens of shaded SVG parts, optional WebGL shaders, and a beta 3D mode. Install with `npx skills add wheresryan22/anatomy -g` into Claude Code, Codex or other agents, then ask `/anatomy`. Needs Node 20.10+, no dependencies. MIT.
+- **Forked from:** [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)
+- **Details:** [README](https://github.com/rosaldo/anatomy/blob/main/README.md)
+
+### [AppFlowy](https://github.com/rosaldo/AppFlowy)
+
+- **What it does and how to use it with AI:** Desktop and mobile workspace that brings docs, wikis, kanban boards and databases together with AI, built in Flutter and Rust as an open-source alternative to Notion. Download builds for macOS, Windows, Linux, iOS and Android, or self-host and keep the data on your own infrastructure. AGPL-3.0.
+- **Forked from:** [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)
+- **Details:** [README](https://github.com/rosaldo/AppFlowy/blob/main/README.md)
 
 ### [artcraft](https://github.com/rosaldo/artcraft)
 
@@ -152,11 +176,23 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 
 ## C
 
+### [cal.diy](https://github.com/rosaldo/cal.diy)
+
+- **What it does and how to use it with AI:** Self-hosted scheduling platform and fully MIT-licensed community edition of Cal.com, with enterprise features, license keys and the open-core split removed. Clone the repo, run `yarn`, fill the .env secrets and use `yarn dx` with Docker for a local Postgres and seeded users. Needs Node 18+, PostgreSQL 13+ and Yarn.
+- **Forked from:** [calcom/cal.diy](https://github.com/calcom/cal.diy)
+- **Details:** [README](https://github.com/rosaldo/cal.diy/blob/main/README.md)
+
 ### [camofox-browser](https://github.com/rosaldo/camofox-browser)
 
 - **What it does and how to use it with AI:** Anti-detection browser server for AI agents, built on Camoufox, a Firefox fork that spoofs fingerprints at the C++ level. Presents itself as a drop-in replacement for Puppeteer and Playwright when bot detection blocks an agent's browsing.
 - **Forked from:** [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser)
 - **Details:** [README](https://github.com/rosaldo/camofox-browser/blob/master/README.md)
+
+### [Cap](https://github.com/rosaldo/Cap)
+
+- **What it does and how to use it with AI:** Desktop screen recorder and self-hostable sharing platform, an open-source Loom alternative with instant links, local studio editing, transcripts and viewer analytics. Download it for macOS, Windows or Linux, or clone the repo and run `docker compose up -d` to self-host. AGPLv3.
+- **Forked from:** [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
+- **Details:** [README](https://github.com/rosaldo/Cap/blob/main/README.md)
 
 ### [career-ops](https://github.com/rosaldo/career-ops)
 
@@ -176,17 +212,35 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **Forked from:** [ccxt/ccxt](https://github.com/ccxt/ccxt)
 - **Details:** [README](https://github.com/rosaldo/ccxt/blob/master/README.md)
 
+### [chatwoot](https://github.com/rosaldo/chatwoot)
+
+- **What it does and how to use it with AI:** Self-hosted customer support platform that merges live chat, email, WhatsApp, Instagram, Telegram and other channels into one inbox, with the Captain AI agent and a help center. Deploy with the Heroku or DigitalOcean one-click buttons, or on your own server following the deployment guide. MIT.
+- **Forked from:** [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)
+- **Details:** [README](https://github.com/rosaldo/chatwoot/blob/develop/README.md)
+
 ### [CL4R1T4S](https://github.com/rosaldo/CL4R1T4S)
 
 - **What it does and how to use it with AI:** Collection of extracted system prompts, guidelines and tools from major AI models and agents (OpenAI, Google, Anthropic, xAI, Cursor, Devin and others). Plain text to read and study how AI labs shape model behavior; nothing to install.
 - **Forked from:** [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S)
 - **Details:** [README](https://github.com/rosaldo/CL4R1T4S/blob/main/README.md)
 
+### [claude-animated-shorts](https://github.com/rosaldo/claude-animated-shorts)
+
+- **What it does and how to use it with AI:** Claude skill that makes 55–70 s vertical animated shorts, with 2D characters in a painted 3D town, ink outlines, gliding cameras and a synthesized score. Copy it to `~/.claude/skills/cartoon-3d-short/` and ask Claude to use the cartoon short skill; rendering uses three.js inside Remotion and needs Node, Python 3 and ffmpeg. MIT.
+- **Forked from:** [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts)
+- **Details:** [README](https://github.com/rosaldo/claude-animated-shorts/blob/main/README.md)
+
 ### [claude-animation-skills](https://github.com/rosaldo/claude-animation-skills)
 
 - **What it does and how to use it with AI:** Claude Code skills that make reel animations without footage (3D map route, exploded view, line graph, stick figure, low-poly, voxel and other styles), rendered on your own computer. Needs ffmpeg, Node.js and Python; clone it and run `./install.sh`, or install it as a Claude Code plugin.
 - **Forked from:** [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)
 - **Details:** [README](https://github.com/rosaldo/claude-animation-skills/blob/main/README.md)
+
+### [Claude-BugHunter](https://github.com/rosaldo/Claude-BugHunter)
+
+- **What it does and how to use it with AI:** Claude Code skill bundle for authorized bug hunting and red-team work: 85 skills, 16 slash commands and 681 patterns from disclosed reports across 24 vulnerability classes, loaded when you describe the target in plain English. Install via `/plugin marketplace add elementalsouls/Claude-BugHunter` or run scripts/install.sh. MIT.
+- **Forked from:** [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+- **Details:** [README](https://github.com/rosaldo/Claude-BugHunter/blob/main/README.md)
 
 ### [Claude-Code-Frontend-Design-Toolkit](https://github.com/rosaldo/Claude-Code-Frontend-Design-Toolkit)
 
@@ -199,6 +253,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Library of offensive security skills for Claude: `SKILL.md` files that prime it with methodology for attack surfaces such as SQL injection, shellcode and exploit development. Drop them into your skills folder for authorized security work.
 - **Forked from:** [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)
 - **Details:** [README](https://github.com/rosaldo/Claude-Red/blob/main/README.md)
+
+### [claude-seo](https://github.com/rosaldo/claude-seo)
+
+- **What it does and how to use it with AI:** Claude Code plugin that runs a full SEO audit in 10 to 15 minutes: technical crawl, E-E-A-T, Schema.org, Core Web Vitals, AI-search citation odds, local and e-commerce checks, then a prioritised fix plan. Install from its marketplace, run `/seo setup` and then `/seo audit`; 29 sub-skills and 20 agents. MIT.
+- **Forked from:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
+- **Details:** [README](https://github.com/rosaldo/claude-seo/blob/main/README.md)
 
 ### [CLI-Anything](https://github.com/rosaldo/CLI-Anything)
 
@@ -223,6 +283,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Modular engine for AI image and media generation with a graph/node interface, plus an API and a backend. Download it, put checkpoints in `models/checkpoints` and build workflows visually, or call it through its API from your own tools.
 - **Forked from:** [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)
 - **Details:** [README](https://github.com/rosaldo/ComfyUI/blob/master/README.md)
+
+### [Concat](https://github.com/rosaldo/Concat)
+
+- **What it does and how to use it with AI:** Video editor for macOS, Windows, Linux and Android with auto-captions, voice isolation, text-to-speech, background removal, keyframes and 4K export, all offline on your machine. Download a build or compile with Rust 1.93+ and FFmpeg 7+; `concat --mcp` lets a coding agent edit. AGPL-3.0.
+- **Forked from:** [jub0t/Concat](https://github.com/jub0t/Concat)
+- **Details:** [README](https://github.com/rosaldo/Concat/blob/main/README.md)
 
 ### [context-mode](https://github.com/rosaldo/context-mode)
 
@@ -319,6 +385,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Libraries and tools for processing audio, video, subtitles and related metadata: codecs, container formats, filters and scaling. Use the `ffmpeg` command to convert and stream media, `ffprobe` to inspect it and `ffplay` to play it, or link the libav* libraries into your own code.
 - **Forked from:** [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg)
 - **Details:** [README](https://github.com/rosaldo/FFmpeg/blob/master/README.md)
+
+### [ffmpeg-skill](https://github.com/rosaldo/ffmpeg-skill)
+
+- **What it does and how to use it with AI:** Agent skill that gives Claude Code, Cursor, Codex or any MCP client a local video editor: 41 FFmpeg tools for cutting, captions, reframing, silence removal, loudness and platform exports, each building its command and checking the written file. Run `npx ffmpeg-skill`; needs only ffmpeg and python3. MIT.
+- **Forked from:** [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+- **Details:** [README](https://github.com/rosaldo/ffmpeg-skill/blob/main/README.md)
 
 ### [flagr](https://github.com/rosaldo/flagr)
 
@@ -456,6 +528,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 
 ## H
 
+### [hallmark](https://github.com/rosaldo/hallmark)
+
+- **What it does and how to use it with AI:** Agent skill for Claude Code, Cursor, Codex and OpenCode that lays out a page in one of fifty themes, checks it in a real browser against the tells of machine-made design, then has a fresh-context reviewer judge it. Install with `npx skills add nutlope/hallmark -g`. MIT.
+- **Forked from:** [Nutlope/hallmark](https://github.com/Nutlope/hallmark)
+- **Details:** [README](https://github.com/rosaldo/hallmark/blob/main/README.md)
+
 ### [harness2](https://github.com/rosaldo/harness2)
 
 - **What it does and how to use it with AI:** Harness²: a plug-and-play framework for recursive agent harnessing. It improves the system around a model (prompts, tools, memory, skills, orchestration) while the model weights stay fixed, so agents can handle tasks unseen when the harness was designed.
@@ -473,6 +551,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Compresses what an AI agent reads (tool outputs, logs, RAG chunks, files, conversation history) on your machine before it reaches the LLM, as a library, proxy, agent wrapper or MCP server. Call `compress(messages)` from the `headroom-ai` package, or wrap a coding agent with `headroom wrap claude`.
 - **Forked from:** [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)
 - **Details:** [README](https://github.com/rosaldo/headroom/blob/main/README.md)
+
+### [herk-edit-kit](https://github.com/rosaldo/herk-edit-kit)
+
+- **What it does and how to use it with AI:** Video-editing kit for Codex and Claude Code from Nate Herk, built on HyperFrames: 15 skills that transcribe footage, cut silence and mistakes, plan the story and render captions, B-roll and 406 motion-graphics cards. Needs Node 22+, Git, FFmpeg and Chrome; clone it, then run `npm ci` and `npm run setup`.
+- **Forked from:** [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)
+- **Details:** [README](https://github.com/rosaldo/herk-edit-kit/blob/main/README.md)
 
 ### [hermes-agent](https://github.com/rosaldo/hermes-agent)
 
@@ -499,6 +583,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Skill that stops your coding assistant from burying the answer: action first, numbered steps, no filler. To install, paste the one-line instruction from the README into your CLI prompt and the agent follows the repo's `AGENTS.md`.
 - **Forked from:** [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
 - **Details:** [README](https://github.com/rosaldo/i-have-adhd/blob/main/README.md)
+
+### [impeccable](https://github.com/rosaldo/impeccable)
+
+- **What it does and how to use it with AI:** Agent skill that gives coding tools a design vocabulary: 24 commands such as `polish`, `bolder`, `critique` and `harden` to steer an interface, plus a 62-rule detector for AI slop and accessibility problems that needs no LLM. Run `npx impeccable login`, then `/impeccable init`.
+- **Forked from:** [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
+- **Details:** [README](https://github.com/rosaldo/impeccable/blob/main/README.md)
 
 ### [instagram-agent-skill](https://github.com/rosaldo/instagram-agent-skill)
 
@@ -542,6 +632,18 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **Forked from:** [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
 - **Details:** [README](https://github.com/rosaldo/lemo-opuscar/blob/main/README.md)
 
+### [LibreChat](https://github.com/rosaldo/LibreChat)
+
+- **What it does and how to use it with AI:** Web app that self-hosts one chat interface for OpenAI, Claude, Gemini, DeepSeek and local models, with agents and subagents, MCP servers, artifacts, a sandboxed code interpreter, web search, memory and multi-user access. Deploy it on your own server with the bundled Docker Compose stack.
+- **Forked from:** [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)
+- **Details:** [README](https://github.com/rosaldo/LibreChat/blob/main/README.md)
+
+### [line-art-animation](https://github.com/rosaldo/line-art-animation)
+
+- **What it does and how to use it with AI:** Agent plugin and dependency-free TypeScript library for animated line-art SVG: ink figures that walk, run and tip a hat, gaits from a walk model, springs and wind, and scenes with a day-night palette. Install from a clone with `claude plugin marketplace add` or the Codex equivalent; Node 22.18+. MIT.
+- **Forked from:** [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation)
+- **Details:** [README](https://github.com/rosaldo/line-art-animation/blob/main/README.md)
+
 ### [litellm](https://github.com/rosaldo/litellm)
 
 - **What it does and how to use it with AI:** Open-source AI gateway to call 100+ LLM providers (OpenAI, Anthropic, Gemini, Bedrock, Azure and more) in the OpenAI format, with cost tracking, guardrails, load balancing and logging. Use the Python SDK or deploy the proxy server and point your agents at it.
@@ -579,6 +681,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Fast and accurate AI-powered detection of a file's content type, from the bytes rather than the extension.
 - **Forked from:** [google/magika](https://github.com/google/magika)
 - **Details:** [README](https://github.com/rosaldo/magika/blob/main/README.md)
+
+### [mailflare](https://github.com/rosaldo/mailflare)
+
+- **What it does and how to use it with AI:** Web app that replaces Google Workspace on your own domain: mailboxes over Cloudflare Email, Resend or SES, routing rules, calendar, booking links, Drive and AI agents that search mail and draft replies over MCP. Deploy on Cloudflare, Vercel or one Docker container, with SQLite, Postgres or MySQL set by `DATABASE_URL`.
+- **Forked from:** [hieunc229/mailflare](https://github.com/hieunc229/mailflare)
+- **Details:** [README](https://github.com/rosaldo/mailflare/blob/main/README.md)
 
 ### [manim](https://github.com/rosaldo/manim)
 
@@ -646,6 +754,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **Forked from:** [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
 - **Details:** [README](https://github.com/rosaldo/motionmaxxing/blob/main/README.md)
 
+### [MultiPath](https://github.com/rosaldo/MultiPath)
+
+- **What it does and how to use it with AI:** Desktop tray app for Windows, Linux and macOS that spreads the PC's connections across Wi-Fi, Ethernet and a USB-tethered phone at once, choosing a network per connection by measured speed. Download a release; there is no server, relay or account, and one connection still stays on one network. Not an AI tool. MIT.
+- **Forked from:** [uditya-kumar/MultiPath](https://github.com/uditya-kumar/MultiPath)
+- **Details:** [README](https://github.com/rosaldo/MultiPath/blob/main/README.md)
+
 ## N
 
 ### [NeoGoAgents](https://github.com/rosaldo/NeoGoAgents)
@@ -692,6 +806,18 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **Forked from:** [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
 - **Details:** [README](https://github.com/rosaldo/OmniRoute/blob/release/v3.8.55/README.md)
 
+### [open-higgsfield](https://github.com/rosaldo/open-higgsfield)
+
+- **What it does and how to use it with AI:** Web studio for image and video generation with 38 models (8 image, 30 video) behind one prompt bar, per-model settings and a gallery of finished runs. Use the hosted build at openhiggsfield.ai or self-host with `pnpm install` and `pnpm dev`, then add your own platform key as `id:secret`.
+- **Forked from:** [wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield)
+- **Details:** [README](https://github.com/rosaldo/open-higgsfield/blob/main/README.md)
+
+### [open-seo](https://github.com/rosaldo/open-seo)
+
+- **What it does and how to use it with AI:** Web app and MCP server for SEO work — keyword research, rank tracking, competitor insights, backlinks, site audits and AI visibility — run as a pay-as-you-go alternative to Semrush and Ahrefs. Connect it to Claude, ChatGPT or Codex, or self-host with Docker; you supply a DataForSEO API key. MIT.
+- **Forked from:** [every-app/open-seo](https://github.com/every-app/open-seo)
+- **Details:** [README](https://github.com/rosaldo/open-seo/blob/main/README.md)
+
 ### [openclaw](https://github.com/rosaldo/openclaw)
 
 - **What it does and how to use it with AI:** Personal AI assistant that runs on your own computer and answers in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp and more. Models and agent harnesses (Claude, Codex, local models) are swappable plugins.
@@ -715,6 +841,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** PDF parser for AI-ready data: extracts Markdown, JSON with bounding boxes and HTML, in a deterministic local mode or a hybrid mode with AI for complex pages. Filters hidden prompt injection attempts found in PDFs before they reach your LLM.
 - **Forked from:** [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 - **Details:** [README](https://github.com/rosaldo/opendataloader-pdf/blob/main/README.md)
+
+### [openfilm](https://github.com/rosaldo/openfilm)
+
+- **What it does and how to use it with AI:** Agent skill and desktop app that turn a coding agent into a video agent: it finds footage, music and voices, writes each shot and cuts them together live, and timeline, canvas and color editors let you adjust any part by hand. Add it with `npx skills add openfilm/openfilm` (Node 22.2+, ffmpeg). MIT.
+- **Forked from:** [openfilm/openfilm](https://github.com/openfilm/openfilm)
+- **Details:** [README](https://github.com/rosaldo/openfilm/blob/main/README.md)
 
 ### [OpenFlow](https://github.com/rosaldo/OpenFlow)
 
@@ -745,6 +877,18 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Agentic video production system: 12 pipelines, 100+ tools and 700+ agent skill and knowledge files that turn your AI coding assistant into a video studio. Open the repository in your assistant and describe the video you want.
 - **Forked from:** [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
 - **Details:** [README](https://github.com/rosaldo/OpenMontage/blob/main/README.md)
+
+### [openproject](https://github.com/rosaldo/openproject)
+
+- **What it does and how to use it with AI:** Web app for project, portfolio and product management with Gantt charts, agile boards (Kanban, Scrum, SAFe), time tracking, budgets, wikis and meeting minutes, as a self-hosted Jira and MS Project alternative. Get the free Community edition and follow the install guides. GPL-3.0. Not an AI tool.
+- **Forked from:** [opf/openproject](https://github.com/opf/openproject)
+- **Details:** [README](https://github.com/rosaldo/openproject/blob/dev/README.md)
+
+### [openwhispr](https://github.com/rosaldo/openwhispr)
+
+- **What it does and how to use it with AI:** Desktop dictation app for macOS, Windows and Linux: press a hotkey, speak and the text lands at your cursor, using local Whisper, NVIDIA Parakeet, Cohere or Orukeet models, with meeting transcription, notes and an MCP server. Install a release build or run `npm install && npm run dev` on Node 24+. MIT.
+- **Forked from:** [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr)
+- **Details:** [README](https://github.com/rosaldo/openwhispr/blob/main/README.md)
 
 ### [openzeppelin-contracts](https://github.com/rosaldo/openzeppelin-contracts)
 
@@ -813,6 +957,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** PDF generation library in TypeScript and React with a WYSIWYG template designer, viewer and generator, for browser and Node.js. Not AI-specific; templates are data, so an agent can produce documents by filling them in.
 - **Forked from:** [pdfme/pdfme](https://github.com/pdfme/pdfme)
 - **Details:** [README](https://github.com/rosaldo/pdfme/blob/main/README.md)
+
+### [phone-harness](https://github.com/rosaldo/phone-harness)
+
+- **What it does and how to use it with AI:** CLI and agent skill that let Claude Code, Codex or another agent drive a real phone: scroll, tap, type and read the screen through macOS iPhone Mirroring or adb on Android, with no jailbreak and nothing installed on the device. Install with uv on Python 3.12 and run `phone-harness doctor`. MIT.
+- **Forked from:** [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness)
+- **Details:** [README](https://github.com/rosaldo/phone-harness/blob/main/README.md)
 
 ### [photoguard](https://github.com/rosaldo/photoguard)
 
@@ -914,6 +1064,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **Forked from:** [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 - **Details:** [README](https://github.com/rosaldo/reverse-api-engineer/blob/main/README.md)
 
+### [reverse-engineer-marketing](https://github.com/rosaldo/reverse-engineer-marketing)
+
+- **What it does and how to use it with AI:** CLI, MCP server and local web app that take one company link and report the whole marketing machine behind it — paid ads, organic social, SEO, Reddit, founders, funnel and positioning history — with a source cited for every claim. Run `npx reverse-engineer-marketing linear.app`. MIT.
+- **Forked from:** [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing)
+- **Details:** [README](https://github.com/rosaldo/reverse-engineer-marketing/blob/main/README.md)
+
 ### [roast-room](https://github.com/rosaldo/roast-room)
 
 - **What it does and how to use it with AI:** A council of AI advisors modeled on public figures (Bezos, Paul Graham, Hormozi, Buffett and others, twelve in all) debates your business decision in Claude Code, shown around a table in a small local web app, and hands you a scored verdict with a PDF. Run `npm start`, open Claude Code in the folder and type `/roast-room` with your decision; `/newroaster` adds an advisor.
@@ -1001,6 +1157,18 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **Details:** [README](https://github.com/rosaldo/streamlit-example/blob/master/README.md)
 
 ## T
+
+### [t3code](https://github.com/rosaldo/t3code)
+
+- **What it does and how to use it with AI:** Control plane for coding agents: one server shows the same threads on desktop, web, iOS and Android and drives Claude Code, Codex, Cursor, OpenCode or any ACP agent you use, with a git worktree per thread and commit, push and PR from the app. Install with `curl -fsSL https://t3.codes/install.sh | sh`, then run `t3`. MIT.
+- **Forked from:** [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+- **Details:** [README](https://github.com/rosaldo/t3code/blob/main/README.md)
+
+### [tabler](https://github.com/rosaldo/tabler)
+
+- **What it does and how to use it with AI:** HTML admin dashboard kit on Bootstrap 5 with more than 120 demo pages, over 6,000 Tabler Icons, dark mode and RTL stylesheets, plus Sass sources and TypeScript types. Load it from a CDN or run `npm install @tabler/core`; a skill is available so a coding agent reads the real docs. MIT. Not an AI tool.
+- **Forked from:** [tabler/tabler](https://github.com/tabler/tabler)
+- **Details:** [README](https://github.com/rosaldo/tabler/blob/dev/README.md)
 
 ### [textbee](https://github.com/rosaldo/textbee)
 
@@ -1139,6 +1307,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** CLI that answers "why is this running?" by tracing a process, port, container or file back to the chain that started it, as a report, JSON or interactive TUI. Single static binary for Linux, macOS, FreeBSD and Windows: install with the install script, brew or `go install`, then run e.g. `witr --port 8080`.
 - **Forked from:** [pranshuparmar/witr](https://github.com/pranshuparmar/witr)
 - **Details:** [README](https://github.com/rosaldo/witr/blob/main/README.md)
+
+### [wrkflw](https://github.com/rosaldo/wrkflw)
+
+- **What it does and how to use it with AI:** Rust CLI that runs GitHub Actions workflows on your own machine in Docker or Podman and ends each run with a verdict on how much its pass proves. `wrkflw gate --install-hook` runs what CI would run before every push, and `wrkflw compare <run URL>` checks it against a finished GitHub run. MIT.
+- **Forked from:** [bahdotsh/wrkflw](https://github.com/bahdotsh/wrkflw)
+- **Details:** [README](https://github.com/rosaldo/wrkflw/blob/main/README.md)
 
 ## X
 
