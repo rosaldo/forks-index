@@ -4,7 +4,7 @@
 
 [\[A\]](#a) [\[B\]](#b) [\[C\]](#c) [\[D\]](#d) [\[E\]](#e) [\[F\]](#f) [\[G\]](#g) [\[H\]](#h) [\[I\]](#i) [\[J\]](#j) [\[K\]](#k) [\[L\]](#l) [\[M\]](#m) [\[N\]](#n) [\[O\]](#o) [\[P\]](#p) [\[Q\]](#q) [\[R\]](#r) [\[S\]](#s) [\[T\]](#t) [\[U\]](#u) [\[V\]](#v) [\[W\]](#w) [\[X\]](#x) [\[Y\]](#y) [\[Z\]](#z) 
 
-Um inventário de 216 projetos de código aberto com fork feito por [rosaldo](https://github.com/rosaldo), explicados para você saber o que cada um faz e como usar com uma IA sem precisar abrir o projeto. Cobre agentes de código com IA (Claude Code, Codex, Cursor, OpenCode), skills de agentes, servidores MCP, gateways de LLM, inferência local de LLM, RAG e extração de documentos, além das ferramentas em volta deles.
+Um inventário de 218 projetos de código aberto com fork feito por [rosaldo](https://github.com/rosaldo), explicados para você saber o que cada um faz e como usar com uma IA sem precisar abrir o projeto. Cobre agentes de código com IA (Claude Code, Codex, Cursor, OpenCode), skills de agentes, servidores MCP, gateways de LLM, inferência local de LLM, RAG e extração de documentos, além das ferramentas em volta deles.
 
 Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma compacta.
 
@@ -21,6 +21,12 @@ Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma com
 - **O que faz e como usar com IA:** CLI nativa em Rust, rápida, que dá aos agentes de IA um navegador real para automatizar. Instale com npm ou brew, rode `agent-browser install` para baixar o Chrome e deixe seu agente de código controlar páginas por comandos no shell.
 - **Fork de:** [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 - **Detalhes:** [README](https://github.com/rosaldo/agent-browser/blob/main/README.md)
+
+### [agent-orchestrator](https://github.com/rosaldo/agent-orchestrator)
+
+- **O que faz e como usar com IA:** App desktop que conduz uma frota de agentes de código da tarefa ao PR mesclado: cada worker ganha sua própria branch e worktree, falhas de CI e comentários de review voltam ao agente dono da branch, num quadro Kanban. Suporta Claude Code, Codex e 35+ agentes, com apps para iPhone e Android. Instale com `brew install --cask agent-orchestrator`. Apache-2.0.
+- **Fork de:** [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)
+- **Detalhes:** [README](https://github.com/rosaldo/agent-orchestrator/blob/main/README.md)
 
 ### [agent-os](https://github.com/rosaldo/agent-os)
 
@@ -69,6 +75,12 @@ Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma com
 - **O que faz e como usar com IA:** Synkra AIOX, framework de orquestração de IA com foco em CLI, com agentes especializados e fluxos para qualquer domínio. Ative os agentes dentro da sua ferramenta, por exemplo `/agent-name` no Claude Code ou `/skills` no Codex CLI. Distribuído no npm como `@aiox-squads/core`.
 - **Fork de:** [SynkraAI/aiox-core](https://github.com/SynkraAI/aiox-core)
 - **Detalhes:** [README](https://github.com/rosaldo/aiox-core/blob/main/README.md)
+
+### [airhand](https://github.com/rosaldo/airhand)
+
+- **O que faz e como usar com IA:** Área de trabalho remota sobre QUIC com vídeo AV1, HEVC ou H.264 na GPU a até 120 fps, descarte de quadros em redes lentas e criptografia ponta a ponta; um app é host e controlador em Windows, macOS, Linux, Android, iOS e navegador. Suba o relay com `docker compose up -d` e compile o cliente Tauri com `npm run tauri build`. MIT. Não é uma ferramenta de IA.
+- **Fork de:** [sqlpxc/airhand](https://github.com/sqlpxc/airhand)
+- **Detalhes:** [README](https://github.com/rosaldo/airhand/blob/main/README.md)
 
 ### [anatomy](https://github.com/rosaldo/anatomy)
 

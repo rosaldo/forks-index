@@ -4,7 +4,7 @@
 
 [\[A\]](#a) [\[B\]](#b) [\[C\]](#c) [\[D\]](#d) [\[E\]](#e) [\[F\]](#f) [\[G\]](#g) [\[H\]](#h) [\[I\]](#i) [\[J\]](#j) [\[K\]](#k) [\[L\]](#l) [\[M\]](#m) [\[N\]](#n) [\[O\]](#o) [\[P\]](#p) [\[Q\]](#q) [\[R\]](#r) [\[S\]](#s) [\[T\]](#t) [\[U\]](#u) [\[V\]](#v) [\[W\]](#w) [\[X\]](#x) [\[Y\]](#y) [\[Z\]](#z) 
 
-An inventory of 216 open source projects forked by [rosaldo](https://github.com/rosaldo), explained so you can tell what each one does and how to use it with an AI without opening it. It covers AI coding agents (Claude Code, Codex, Cursor, OpenCode), agent skills, MCP servers, LLM gateways, local LLM inference, RAG and document extraction, plus the tools around them.
+An inventory of 218 open source projects forked by [rosaldo](https://github.com/rosaldo), explained so you can tell what each one does and how to use it with an AI without opening it. It covers AI coding agents (Claude Code, Codex, Cursor, OpenCode), agent skills, MCP servers, LLM gateways, local LLM inference, RAG and document extraction, plus the tools around them.
 
 For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 
@@ -21,6 +21,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Fast native Rust CLI that gives AI agents a real browser to automate. Install it with npm or brew, run `agent-browser install` to download Chrome, then let your coding agent drive pages through shell commands.
 - **Forked from:** [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 - **Details:** [README](https://github.com/rosaldo/agent-browser/blob/main/README.md)
+
+### [agent-orchestrator](https://github.com/rosaldo/agent-orchestrator)
+
+- **What it does and how to use it with AI:** Desktop app that runs a fleet of coding agents from task to merged PR: each worker gets its own branch and worktree, CI failures and reviews return to the owning agent, tracked on a Kanban board. Supports Claude Code, Codex and 35+ agents, plus iPhone and Android apps. Install with `brew install --cask agent-orchestrator`. Apache-2.0.
+- **Forked from:** [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)
+- **Details:** [README](https://github.com/rosaldo/agent-orchestrator/blob/main/README.md)
 
 ### [agent-os](https://github.com/rosaldo/agent-os)
 
@@ -69,6 +75,12 @@ For LLMs and crawlers: [llms.txt](llms.txt) has this list in a compact form.
 - **What it does and how to use it with AI:** Synkra AIOX, a CLI-first AI orchestration framework with specialized agents and workflows for any domain. Activate agents inside your tool, for example `/agent-name` in Claude Code or `/skills` in Codex CLI. Distributed on npm as `@aiox-squads/core`.
 - **Forked from:** [SynkraAI/aiox-core](https://github.com/SynkraAI/aiox-core)
 - **Details:** [README](https://github.com/rosaldo/aiox-core/blob/main/README.md)
+
+### [airhand](https://github.com/rosaldo/airhand)
+
+- **What it does and how to use it with AI:** Remote desktop over QUIC: AV1, HEVC or H.264 encoded on the GPU at up to 120 fps, frame skipping on slow links and end-to-end encryption, and one app is host and controller on Windows, macOS, Linux, Android, iOS and browser. Start the relay with `docker compose up -d`, build the client with `npm run tauri build`. MIT. Not an AI tool.
+- **Forked from:** [sqlpxc/airhand](https://github.com/sqlpxc/airhand)
+- **Details:** [README](https://github.com/rosaldo/airhand/blob/main/README.md)
 
 ### [anatomy](https://github.com/rosaldo/anatomy)
 
