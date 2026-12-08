@@ -70,7 +70,7 @@ visit_fork() {
     state="$(sync_branch "$name" "$parent" "$branch")"
     link="$(api "repos/$OWNER/$name/readme?ref=$branch" --jq .html_url)" || link=""
   else
-    parent=""
+    parent="-"
   fi
   # The upstream's branch may not exist in the fork: use the fork's own README then.
   [[ "$link" == https://* ]] || link="$(api "repos/$OWNER/$name/readme" --jq .html_url)" || link=""
@@ -131,7 +131,7 @@ render_list() {
     if [[ "$lang" == en ]]; then text="${EN[$n]:-${GITHUB[$n]:-}}"; else text="${PT[$n]:-${GITHUB[$n]:-}}"; fi
     printf '\n### [%s](https://github.com/%s/%s)\n\n' "$n" "$OWNER" "$n"
     printf -- '- **%s:** %s\n' "$usage" "${text:-—}"
-    if [[ -n "$parent" ]]; then printf -- '- **%s:** [%s](https://github.com/%s)\n' "$origin" "$parent" "$parent"
+    if [[ "$parent" != "-" ]]; then printf -- '- **%s:** [%s](https://github.com/%s)\n' "$origin" "$parent" "$parent"
     else printf -- '- **%s:** %s\n' "$origin" "$gone"; fi
     if [[ -n "$link" ]]; then printf -- '- **%s:** [README](%s)\n' "$details" "$link"
     else printf -- '- **%s:** %s\n' "$details" "$no_readme"; fi

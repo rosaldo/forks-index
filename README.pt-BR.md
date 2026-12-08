@@ -4,7 +4,7 @@
 
 [\[A\]](#a) [\[B\]](#b) [\[C\]](#c) [\[D\]](#d) [\[E\]](#e) [\[F\]](#f) [\[G\]](#g) [\[H\]](#h) [\[I\]](#i) [\[J\]](#j) [\[K\]](#k) [\[L\]](#l) [\[M\]](#m) [\[N\]](#n) [\[O\]](#o) [\[P\]](#p) [\[Q\]](#q) [\[R\]](#r) [\[S\]](#s) [\[T\]](#t) [\[U\]](#u) [\[V\]](#v) [\[W\]](#w) [\[X\]](#x) [\[Y\]](#y) [\[Z\]](#z) 
 
-Um inventário de 218 projetos de código aberto com fork feito por [rosaldo](https://github.com/rosaldo), explicados para você saber o que cada um faz e como usar com uma IA sem precisar abrir o projeto. Cobre agentes de código com IA (Claude Code, Codex, Cursor, OpenCode), skills de agentes, servidores MCP, gateways de LLM, inferência local de LLM, RAG e extração de documentos, além das ferramentas em volta deles.
+Um inventário de 225 projetos de código aberto com fork feito por [rosaldo](https://github.com/rosaldo), explicados para você saber o que cada um faz e como usar com uma IA sem precisar abrir o projeto. Cobre agentes de código com IA (Claude Code, Codex, Cursor, OpenCode), skills de agentes, servidores MCP, gateways de LLM, inferência local de LLM, RAG e extração de documentos, além das ferramentas em volta deles.
 
 Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma compacta.
 
@@ -290,6 +290,12 @@ Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma com
 - **Fork de:** [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
 - **Detalhes:** [README](https://github.com/rosaldo/codebase-memory-mcp/blob/main/README.md)
 
+### [colibri](https://github.com/rosaldo/colibri)
+
+- **O que faz e como usar com IA:** Motor de inferência em C que roda modelos mistura de especialistas de ponta na sua máquina: especialistas quentes na GPU (CUDA ou Vulkan), mornos na RAM e o resto lido do NVMe. Pede 8 GB de RAM e 22 GB livres; `./start-here.sh` escolhe o modelo, compila o motor e serve uma API compatível com OpenAI na porta 8000. Apache-2.0.
+- **Fork de:** [JustVugg/colibri](https://github.com/JustVugg/colibri)
+- **Detalhes:** [README](https://github.com/rosaldo/colibri/blob/main/README.md)
+
 ### [ComfyUI](https://github.com/rosaldo/ComfyUI)
 
 - **O que faz e como usar com IA:** Motor modular para gerar imagem e mídia com IA, com interface de grafo/nós, API e backend. Baixe, coloque os checkpoints em `models/checkpoints` e monte fluxos visualmente, ou chame pela API a partir das suas próprias ferramentas.
@@ -307,6 +313,12 @@ Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma com
 - **O que faz e como usar com IA:** Plugin gratuito e local para 11 agentes de código que executa o trabalho das ferramentas num sandbox e guarda a saída completa num índice SQLite local, para só a parte pedida pelo agente chegar ao contexto dele. Exige Node 24.15+; cada agente tem seu comando de instalação (Claude Code: `claude plugin marketplace add mksglu/context-mode` e depois `claude plugin install context-mode@context-mode`).
 - **Fork de:** [mksglu/context-mode](https://github.com/mksglu/context-mode)
 - **Detalhes:** [README](https://github.com/rosaldo/context-mode/blob/main/README.md)
+
+### [context7](https://github.com/rosaldo/context7)
+
+- **O que faz e como usar com IA:** Servidor MCP e CLI que entregam ao agente de código documentação atual e específica da versão das bibliotecas do projeto, com exemplos de código, para não inventar APIs. `npx ctx7 setup` registra no Cursor, Claude Code, OpenCode ou outro cliente; requer Node.js 22.13+. Ferramentas: `resolve-library-id` e `query-docs`. MIT.
+- **Fork de:** [upstash/context7](https://github.com/upstash/context7)
+- **Detalhes:** [README](https://github.com/rosaldo/context7/blob/master/README.md)
 
 ### [CopilotKit](https://github.com/rosaldo/CopilotKit)
 
@@ -435,6 +447,12 @@ Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma com
 - **Detalhes:** [README](https://github.com/rosaldo/freellmapi/blob/main/README.md)
 
 ## G
+
+### [gemini-mcp](https://github.com/rosaldo/gemini-mcp)
+
+- **O que faz e como usar com IA:** Servidor MCP que coloca o Gemini 3 dentro do Claude Code: consultas com níveis de raciocínio, Google Search, pesquisa profunda com citações, URL, YouTube e PDF, imagens em 4K, vídeo com Veo, fala com 30 vozes e Python. Adicione com `claude mcp add gemini -s user -- env GEMINI_API_KEY=KEY npx -y @rlabs-inc/gemini-mcp`. MIT.
+- **Fork de:** [RLabs-Inc/gemini-mcp](https://github.com/RLabs-Inc/gemini-mcp)
+- **Detalhes:** [README](https://github.com/rosaldo/gemini-mcp/blob/main/README.md)
 
 ### [ghidra](https://github.com/rosaldo/ghidra)
 
@@ -632,6 +650,12 @@ Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma com
 
 ## L
 
+### [laws-of-ux-skills](https://github.com/rosaldo/laws-of-ux-skills)
+
+- **O que faz e como usar com IA:** Três skills do Claude Code que aplicam as 30 Leis de UX no frontend: um conselheiro durante a construção (`/laws-of-ux`), uma auditoria com nota de 0 a 60 e achados priorizados (`/laws-of-ux-review`) e um checklist de 12 pontos pré-merge (`/laws-of-ux-checklist`). Copie as pastas para `~/.claude/skills/`; só Markdown. MIT.
+- **Fork de:** [keysjoao/laws-of-ux-skills](https://github.com/keysjoao/laws-of-ux-skills)
+- **Detalhes:** [README](https://github.com/rosaldo/laws-of-ux-skills/blob/main/README.md)
+
 ### [learnharness](https://github.com/rosaldo/learnharness)
 
 - **O que faz e como usar com IA:** Harness de agentes para desktop voltado a aprender coisas difíceis: agentes de IA planejam e ensinam do seu entendimento atual até seu objetivo, atualizando um retrato de como você raciocina conforme responde.
@@ -741,6 +765,12 @@ Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma com
 - **O que faz e como usar com IA:** Banco de dados vetorial de alto desempenho e nativo da nuvem, para buscar dados não estruturados em escala. É o repositório vetorial por trás de RAG e memória de agentes, com integrações para LangChain, LlamaIndex, OpenAI e Hugging Face.
 - **Fork de:** [milvus-io/milvus](https://github.com/milvus-io/milvus)
 - **Detalhes:** [README](https://github.com/rosaldo/milvus/blob/master/README.md)
+
+### [model2vec](https://github.com/rosaldo/model2vec)
+
+- **O que faz e como usar com IA:** Biblioteca Python de embeddings estáticos que busca um vetor por token no lugar de um transformer: até 30 mil vezes mais rápida na CPU que embeddings de transformer, com o blink-8M de 7,7 milhões de parâmetros e 30 MB. `pip install model2vec` e carregue com `StaticModel.from_pretrained("minishlab/blink-8M")`; sem torch. MIT.
+- **Fork de:** [MinishLab/model2vec](https://github.com/MinishLab/model2vec)
+- **Detalhes:** [README](https://github.com/rosaldo/model2vec/blob/main/README.md)
 
 ### [modern-web-guidance](https://github.com/rosaldo/modern-web-guidance)
 
@@ -1058,6 +1088,12 @@ Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma com
 - **Fork de:** [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)
 - **Detalhes:** [README](https://github.com/rosaldo/rea-video/blob/main/README.md)
 
+### [reanimate](https://github.com/rosaldo/reanimate)
+
+- **O que faz e como usar com IA:** Skill de agente que faz engenharia reversa de animações de site, gravação de tela, mp4, gif ou Lottie: grava o original no navegador headless, monta uma spec de tempo por propriedade, reconstrói na sua stack e filma a cópia até baterem tempo e pixels. Instale com `npx skills add NiazMorshed2007/reanimate -g`; pede Bun 1.1+. MIT.
+- **Fork de:** [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate)
+- **Detalhes:** [README](https://github.com/rosaldo/reanimate/blob/main/README.md)
+
 ### [refine](https://github.com/rosaldo/refine)
 
 - **O que faz e como usar com IA:** Meta-framework React headless para CRUDs corporativos: ferramentas internas, painéis, dashboards e produtos B2B. Hooks resolvem autenticação, permissões, rotas, dados, estado e i18n sem prender a regra de negócio à interface. Use seu design ou Ant Design, MUI, Mantine e Chakra.
@@ -1168,6 +1204,12 @@ Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma com
 - **Fork de:** [streamlit/streamlit-example](https://github.com/streamlit/streamlit-example)
 - **Detalhes:** [README](https://github.com/rosaldo/streamlit-example/blob/master/README.md)
 
+### [strix](https://github.com/rosaldo/strix)
+
+- **O que faz e como usar com IA:** CLI de agentes autônomos de teste de intrusão que executam o app alvo num sandbox, o atacam como um red team, validam cada achado com uma prova de conceito real e sugerem correções. Instale com `curl -sSL https://strix.ai/install | bash`; requer Docker e uma chave de LLM, depois `strix --target ./app`. Apache-2.0.
+- **Fork de:** [usestrix/strix](https://github.com/usestrix/strix)
+- **Detalhes:** [README](https://github.com/rosaldo/strix/blob/main/README.md)
+
 ## T
 
 ### [t3code](https://github.com/rosaldo/t3code)
@@ -1261,7 +1303,7 @@ Para LLMs e robôs de busca: o [llms.txt](llms.txt) traz esta lista em forma com
 ### [VoiceStudio](https://github.com/rosaldo/VoiceStudio)
 
 - **O que faz e como usar com IA:** Estúdio de voz com IA que roda localmente: clonagem e criação de voz, dublagem de vídeo, ditado, transcrição e audiolivros, com os motores baixados conforme a necessidade por um gerenciador de modelos. Instale o app de desktop pelo Homebrew, pelo instalador ou pelo script de uma linha; ele também oferece uma API local e MCP.
-- **Fork de:** [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+- **Fork de:** o repositório original não existe mais
 - **Detalhes:** [README](https://github.com/rosaldo/VoiceStudio/blob/main/README.md)
 
 ### [vphone-ws](https://github.com/rosaldo/vphone-ws)
